@@ -309,20 +309,46 @@ Instead of storing image URL, implement actual image upload:
 # Answer Sheet Template
 
 ```
-Name: ____________________
-Roll No: _________________
-Date: ___________________
+Name: S HARINARAYAN
+Roll No: 24CC019
+Date: 19/12/2025
 
 Section A - MCQ Answers:
-Q1: ___ Q2: ___ Q3: ___ Q4: ___ Q5: ___
-Q6: ___ Q7: ___ Q8: ___ Q9: ___ Q10: ___
+Q1: b Q2: b Q3: c Q4: b Q5: b
+Q6: b Q7: c Q8: b Q9: b Q10: b
 
 Section A - Short Answers:
 Q11: 
+    -->req.query : 
+            req.query is used to get data from the Query Parameter.
+            Eg:'/products?Name=Shoe'
+            To access the parameter we use : req.query.Name
+    -->req.params:
+            req.params is used to get data from Route Parameter.
+            Eg:'/products/123' (here id=123)
+            To access the parameter we use : req.params.id
+    -->req.body:
+            req.body is used to get data from request body.
+            Eg:{"Name"="Shoe","Price"=2000}
+            To access the elements we use : req.body.Name,req.body.Price
+
 Q12:
+    Password Hashing:
+        This is used to protect User Passwords.Saving passwords directly may be not safe because if the database is hacked,the credentials may be misused or used wrrongly.
+
 Q13:
+    *Rate Limiting:
+        Rate Limiting is used to limit the no of requests made by user by API's.It prevents the overload.
+        If user tried to giver more requests it results in "Too many arguments error".
+
 Q14:
+    async/awaits:
+        async/await allows asynchronous database operations to run without blocking the server and makes the code easier to read and handle errors.
 Q15:
+    ->find():
+        The find() method is used to retrieve all the data stored in the database as an array.
+    ->findOne():
+        The findOne() method is used to retrieve first matching element from the database.
 
 Section B, C, D: (Write code in separate files or below)
 ```
